@@ -1,0 +1,9 @@
+
+# CS2-Binder configuration file
+
+[app]
+name = "MyApp"
+
+[logging]
+debug = true
+to_file = true
